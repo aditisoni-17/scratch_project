@@ -1,1 +1,1 @@
-# NOORIFY_JS
+#my project from scratch
